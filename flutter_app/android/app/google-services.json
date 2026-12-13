@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "213465616977",
+    "firebase_url": "https://smarthome-iot-project-2daab-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "smarthome-iot-project-2daab",
+    "storage_bucket": "smarthome-iot-project-2daab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213465616977:android:45ca9ce883255620165e70",
+        "android_client_info": {
+          "package_name": "com.example.smart_home_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "213465616977-bg6mcld0fh93d42r5e1phhbr1pvd6t48.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxJ-sFLQi9IpaqVQnD1K1El0EUu4tqnWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "213465616977-bg6mcld0fh93d42r5e1phhbr1pvd6t48.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
